@@ -1,4 +1,4 @@
-2024.02.15 Encontro 1
+_2024.02.15 Encontro 1_
 
 **Objetivo:** Desenvolvimento de uma plataforma com 2 vertentes: relatório macro dos casos, e, relatório de entrega por demanda individual. 
 **Motivo:** Conhecimento técnico, melhoria no relacionamento com o cliente, melhoria no fluxo de trabalho, melhor visualização dos dados (internamente e externamente). 
