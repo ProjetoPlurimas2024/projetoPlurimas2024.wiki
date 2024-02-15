@@ -10,10 +10,3 @@
 Semana 12/02 – Brainstorming e início da documentação
 Semana 19/02 – 
 Semana 26/02 – 
-Semana 04/03 – 
-Semana 11/03 – 
-Semana 18/03 – 
-Semana 25/03 – 
-Semana 01/04 – 
-
-**Processo: **
